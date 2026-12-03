@@ -86,6 +86,7 @@
                         </VBox>
                      </children>
                   </HBox>
+                   <!--added my name to play button-->
                   <Button fx:id="startGameButton" mnemonicParsing="false" prefHeight="54.0"
                      prefWidth="135.0" text="TIMUR">
                      <graphic>

@@ -14,6 +14,14 @@ import sudoku.model.solver.BacktrackingSudokuSolver;
 
 public class SudokuBoardTest {
 
+    /// my test. it checks if the game ends when the board is solved
+    @Test
+    void testCheckEndGame() throws FillingBoardSudokuException {
+        SudokuBoard sudokuBoard = new SudokuBoard(new BacktrackingSudokuSolver());
+        sudokuBoard.solveGame();
+        assertTrue(sudokuBoard.checkEndGame());
+    }
+
     @Test
     void testFillBoardCorrectness() {
         SudokuBoard sudokuBoard = new SudokuBoard(new BacktrackingSudokuSolver());
